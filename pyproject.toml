@@ -7,7 +7,9 @@ authors = [
     { name = "sakshipandeycse", email = "sakshipandeycse@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "plotly>=7.3.0",
+]
 
 [project.scripts]
 pythonproject1 = "pythonproject1:main"
